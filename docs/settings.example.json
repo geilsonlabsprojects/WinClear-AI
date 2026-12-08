@@ -1,0 +1,14 @@
+{
+  "theme": "system",
+  "language": "pt-BR",
+  "startWithWindows": false,
+  "notifications": true,
+  "checkUpdates": false,
+  "updateFeedUrl": "",
+  "shareContextWithAi": false,
+  "aiConsentExternal": false,
+  "activeProvider": "Ollama local",
+  "providers": [
+    { "type": "openai-compatible", "name": "Ollama local", "endpoint": "http://localhost:11434/v1", "model": "qwen2.5-coder:7b", "temperature": 0.3, "maxTokens": 700 }
+  ]
+}
